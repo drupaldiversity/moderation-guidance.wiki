@@ -1,0 +1,1 @@
+### Responses to help moderators deal with various situations.
